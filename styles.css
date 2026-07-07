@@ -1,5 +1,5 @@
 a {
-  color: #A40B43;
+  color: #0b41a4;
   text-decoration: none;
 }
 
@@ -19,13 +19,13 @@ a.nav:hover {
 }
 
 h1 {
-  color: #A40B43;
+  color: #0b41a4;
   margin-bottom: 2%;
   font-weight: 800;
 }
 
 h2 {
-  color: #A40B43;
+  color: #0b41a4;
   margin-top: 5%;
   margin-bottom: 2%;
   font-weight: 800;
@@ -46,7 +46,7 @@ ul {
 }
 
 li {
-  list-style-type: "\22A2";
+  list-style-type: "\25B8";
   display: list-item;
   padding-inline-start: 0.5em;
   margin-top: 5px;
@@ -72,6 +72,6 @@ body {
   padding-left: 2%;
   padding-right: 2%;
   color: White;
-  background-color: #A40B43;
+  background-color: #0b41a4;
 
 }
