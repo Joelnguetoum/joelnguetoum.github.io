@@ -3,170 +3,166 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Joel Nguetoum</title>
     <link rel="stylesheet" href="styles.css" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fork-awesome@1.2.0/css/fork-awesome.min.css" integrity="sha256-XoaMnoYC5TH6/+ihMEnospgm0J1PM/nioxbOUdnM8HY=" crossorigin="anonymous">
-    <meta name="google-site-verification" content="TwNAJrccNC5ilH6lnwJyDGNib4cLCLcG4WRCAo9gyVI" />
+    <meta name="google-site-verification" content="TwNAJrccNC5ilH6lnwJyDGNib4cLCLcG4WRCAo9gyVI">
 </head>
 
-<body onload="myFunction()">
+<body>
+    <header class="site-header">
+        <h1 class="site-title">Joel Nguetoum</h1>
+        <nav class="site-nav" aria-label="Primary">
+            <a class="nav" href="#about">About me</a>
+            <a class="nav" href="#publi">Publications</a>
+            <a class="nav" href="#talks">Talks</a>
+            <a class="nav" href="#teaching">Teaching</a>
+        </nav>
+    </header>
 
+    <main class="content">
+        <section id="about" class="about-section">
+            <div class="intro">
+                <img class="avatar" src="photo.jpg" alt="Portrait of Joel Nguetoum" width="160" height="160">
+                <div class="bio">
+                    <p>
+                        I am a PhD student under the supervision of
+                        Pascale Le Gall and Boutheina Bannour at the MICS laboratory
+                        of CentraleSupélec and in the LECS laboratory of CEA-LIST.
+                    </p>
+                    <p>
+                        My PhD work focuses on the composition of local interaction models of distributed systems
+                        into global ones using term rewriting and anti-unification techniques.
+                    </p>
+                </div>
+            </div>
 
-<div class="title">
+            <div class="social-links">
+                <button type="button" id="email-toggle" class="icon-button" aria-expanded="false" aria-controls="email" aria-label="Show email address">
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                </button>
+                <a href="https://github.com/Joelnguetoum" aria-label="GitHub profile">
+                    <i class="fa fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://orcid.org/0009-0000-8904-0073" aria-label="ORCID profile">
+                    <i class="fa fa-orcid" aria-hidden="true"></i>
+                </a>
+                <!--<a href="https://hal.science/search/index/q/*/authIdHal_s/christian-joel-nguetoum-kenne" aria-label="HAL profile"><i class="fa fa-hal" aria-hidden="true"></i></a>-->
+                <a href="files/cv.pdf" class="cv-link">CV</a>
+            </div>
 
-<span style="font-size:45px;font-family: 'Courier New', monospace;">Joel Nguetoum</span>
+            <p id="email" class="email-address" hidden>
+                christian (dot) nguetoumkenne (at) cea (dot) fr
+            </p>
+        </section>
 
-<span style="float:right;font-size:20px;margin-top:1%">
-<a class="nav" href="#about">About me</a>
-&nbsp&nbsp&nbsp&nbsp
-<a class="nav" href="#publi">Publications</a>
-&nbsp&nbsp&nbsp&nbsp
-<a class="nav" href="#talks">Talks</a>
-&nbsp&nbsp&nbsp&nbsp
-<a class="nav" href="#teaching">Teaching</a>
-</span>
+        <section aria-labelledby="interests-heading">
+            <h2 id="interests-heading">Research interests</h2>
+            <ul>
+                <li>Unification/Anti-unification</li>
+                <li>Term rewriting</li>
+                <li>Grammatical inference</li>
+                <li>Formal verification</li>
+                <li>Distributed systems</li>
+            </ul>
+        </section>
 
-</div>
+        <section id="publi" aria-labelledby="publi-heading">
+            <h2 id="publi-heading">Publications</h2>
 
+            <h3>Conference papers</h3>
+            <ul>
+                <li>
+                    <strong>Specializing anti-unification for interaction models composition via gate connections</strong><br>
+                    with Boutheina Bannour, Pascale Le Gall and Erwan Mahe<br>
+                    Formal Methods (FM) 2026
+                </li>
+            </ul>
 
+            <h3>Workshop papers</h3>
+            <ul>
+                <li>
+                    <strong>Anti-unification preserving special constants with variants</strong><br>
+                    with Boutheina Bannour, Pascale Le Gall and Erwan Mahe<br>
+                    UNIF 2026
+                </li>
+                <li>
+                    <strong>On the use of generalisation and unification for composing interactions</strong><br>
+                    with Boutheina Bannour and Pascale Le Gall<br>
+                    UNIF 2025
+                </li>
+            </ul>
+        </section>
 
-<div class="content">
+        <section id="implementations" aria-labelledby="implementations-heading">
+            <h2 id="implementations-heading">Implementations</h2>
+            <p>
+                <strong>Generalizer</strong> Research software accompanying FM 2026 publication
+                (The 27th International Symposium on Formal Methods).<br>
+                link: <a href="https://doi.org/10.5281/zenodo.18636309">Zenodo</a>
+            </p>
+            <ul>
+                <li>Designed and implemented algorithms for anti-unification and interaction model composition</li>
+                <li>Evaluated the approach on distributed-system interaction models</li>
+                <li>Received <strong>Distinguished Artifact Award</strong> at Formal Methods 2026</li>
+            </ul>
+        </section>
 
-<img src="photo.jpg" alt="Me" width="20%" align="left" style="border-radius: 50%;margin-right:3%">
+        <section id="talks" aria-labelledby="talks-heading">
+            <h2 id="talks-heading">Talks</h2>
+            <ul>
+                <li>
+                    Specializing anti-unification for interaction models composition via gate connections<br>
+                    Formal Methods 2026, May 2026 <a href="files/slides_FM26.pdf">[Slides]</a>
+                </li>
+                <li>
+                    Specializing anti-unification for interaction models composition via gate connections<br>
+                    AFADL 2026, June 2026 <a href="files/slides_AFADL.pdf">[Slides]</a>
+                </li>
+                <li>
+                    On the use of generalisation and unification for composing interactions<br>
+                    UNIF 2025, July 2025 <a href="files/slides_UNIF_2025.pdf">[Slides]</a>
+                </li>
+                <li>
+                    On the use of anti-unification for composing interactions via gate connection<br>
+                    CNRS/GDR SciLog/ MTV2 2025 seminar, December 2025 <a href="files/slides_MTV2_2025.pdf">[Slides]</a>
+                </li>
+                <li>
+                    Discovery of interaction models of distributed systems from their execution<br>
+                    CNRS/GDR SciLog/ MTV2 2024 seminar, November 2024 <a href="files/slides_MTV2_2024.pdf">[Slides]</a>
+                </li>
+            </ul>
+        </section>
 
-<p id="about">I am a PhD student under the supervision of 
-Pascale Le Gall and Boutheina Bannour at the MICS laboratory 
-of CentraleSupélec and in the LECS laboratory of CEA-LIST.
+        <section id="teaching" aria-labelledby="teaching-heading">
+            <h2 id="teaching-heading">Teaching</h2>
+            <ul>
+                <li>Algorithmique et complexité, CentraleSupélec, 2024-2025</li>
+                <li>Systèmes d'information et Programmation, CentraleSupélec, 2024-2025, 2025-2026</li>
+                <li>Calculus/Linear algebra, CentraleSupélec, 2025-2026</li>
+            </ul>
+        </section>
 
-My PhD work focuses on the inference of interaction models of distributed systems 
-from their execution traces.
-</p>
+        <footer class="site-footer">
+            Last update: <time datetime="2026-12-18">2026-12-18</time>.
+        </footer>
+    </main>
 
-
-
-<p style="text-align:center;font-size:40px">
-<a onClick="toggle('email')"><i class="fa fa-envelope"></i></a>
-&nbsp&nbsp
-<a href="https://github.com/Joelnguetoum"><i class="fa fa-github"></i></a>
-&nbsp&nbsp
-<a href="https://orcid.org/0009-0000-8904-0073"><i class="fa fa-orcid"></i></a>
-&nbsp&nbsp
-<!--<a href="https://hal.science/search/index/q/*/authIdHal_s/christian-joel-nguetoum-kenne"><i class="fa fa-hal"></i></a>
-&nbsp&-->
-<a href="files/cv.pdf"><b>CV</b></i></a>
-</p>
-
-<p id="email" style="display:none;text-align:center;">
-christian (dot) nguetoumkenne (at) cea (dot) fr
-</p>
-
-<script>
-function toggle(obj) {
-          var obj=document.getElementById(obj);
-          if (obj.style.display == "block") obj.style.display = "none";
-          else obj.style.display = "block";
-}
-</script>
-
-
-
-<h2>Research interests</h2>
-
-<ul>
-<li>Unification/Anti-unification</li>
-<li>Term rewriting</li>
-<li>Grammatical inference</li>
-<li>Formal verification</li>
-<li>Distributed systems</li>
-</ul>
-
-
-
-<h2 id="publi">Publications</h2>
-
-<h3>Conference papers</h3>
-
-<ul>
- <li><b>Specializing anti-unification for interaction models composition via gate connections</b> <br>
-with Boutheina Bannour, Pascale Le Gall and Erwan Mahe<br>
-Formal Methods (FM) 2026
-</li>
-
-
-<h3>Workshop papers</h3>
-
- <li><b>Anti-unification preserving special constants with variants</b> <br>
-with Boutheina Bannour, Pascale Le Gall and Erwan Mahe <br>
-UNIF 2026
-</li>
-
- <li><b>On the use of generalisation and unification for composing interactions</b> <br>
-with Boutheina Bannour and Pascale Le Gall <br>
-  UNIF 2025
-</li>
-
-<h2 id="talks">Implementations</h2>
-<b>Generalizer</b>  Research software accompanying FM 2026 publication 
-(The 27th International Symposium on Formal Methods).<br>
- link: <a href="https://doi.org/10.5281/zenodo.18636309">Zenodo</a>
-<ul>
-  <li>Designed and implemented algorithms for anti-unification and interaction model composition</li>
-  <li>Evaluated the approach on distributed-system interaction models</li>
-  <li>Received <b>Distinguished Artifact Award</b> at Formal Methods 2026</li>
-</ul>
-
-
-<h2 id="talks">Talks</h2>
-
-<ul>
-  <li>Specializing anti-unification for interaction models composition via gate connections <br>
-      Formal Methods 2026, May 2026 <a href="files/slides_FM26.pdf">[Slides]</a>
-  </li>
-
-  <li>Specializing anti-unification for interaction models composition via gate connections <br>
-     AFADL 2026, June 2026 <a href="files/slides_AFADL.pdf">[Slides]</a>
-  </li>
-
-  <li>On the use of generalisation and unification for composing interactions <br>
-      UNIF 2025, July 2025 <a href="files/slides_UNIF_2025.pdf">[Slides]</a>
-  </li>
-
-  <li>On the use of anti-unification for composing interactions via gate connection <br>
-      CNRS/GDR SciLog/ MTV2 2025 seminar, December 2025 <a href="files/slides_MTV2_2025.pdf">[Slides]</a>
-  </li>
-
-  <li>Discovery of interaction models of distributed systems from their execution <br>
-      CNRS/GDR SciLog/ MTV2 2024 seminar, November 2024 <a href="files/slides_MTV2_2024.pdf">[Slides]</a>
-  </li>
-  
-</ul>
-
-
-
-<h2 id="teaching">Teaching</h2>
-
-<ul>
-<li>Algorithmique et complexité, CentraleSupélec, 2024-2025</li>
-<li>Systèmes d'information et Programmation, CentraleSupélec, 2024-2025, 2025-2026</li>
-<li>Calculus/Linear algebra, CentraleSupélec, 2025-2026</li>
-</ul>
-
-
-<br/>
-<br/>
-
-Last update: <span id="demo"></span>. <br>
-
-</div>
-  
-<script>
-  function myFunction() {
-    var x = document.lastModified;
-    document.getElementById("demo").innerHTML = new Date(x).toISOString().substr(0, 10);;
-  }
-</script>
-
-
-
+    <script>
+        (function () {
+            const toggleButton = document.getElementById("email-toggle");
+            const emailElement = document.getElementById("email");
+            if (!toggleButton || !emailElement) {
+                return;
+            }
+            toggleButton.addEventListener("click", function () {
+                const isHidden = emailElement.hidden;
+                emailElement.hidden = !isHidden;
+                toggleButton.setAttribute("aria-expanded", String(isHidden));
+            });
+        })();
+    </script>
 </body>
+
 </html>
